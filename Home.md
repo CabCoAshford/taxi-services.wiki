@@ -50,7 +50,7 @@ For inquiries or to book a ride, reach out today:
 
 Phone: 01233 368333
 
-Email: info@cabcotaxiashford.co.uk
+Email: contact@ashfordtaxi.co.uk
 
 Address: Serving Ashford and surrounding areas
 
